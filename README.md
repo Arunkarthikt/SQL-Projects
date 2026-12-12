@@ -1,0 +1,1 @@
+A collection of SQL projects focused on data analysis using PostgreSQL. Includes Coffee Sales Analysis, Domino's Sales Analysis, and Walmart Sales Analysis, demonstrating SQL skills in data querying, filtering, joins, aggregations, subqueries, and business insights.
